@@ -1,10 +1,10 @@
 # Bridge Brawl - Interactive TikTok Live Game
 
-> A Clash Royale style arena battle where your chat sends the troops.
+> A medieval arena battle where your chat sends the troops.
 
 ![Bridge Brawl](thumbnail.webp)
 
-A Clash Royale style arena battle where your viewers are the ones deploying the troops. Two bridges, six towers, three crowns to win, and every barbarian, archer and dragon on the board was paid for by someone in your chat.
+A medieval arena battle where your viewers are the ones deploying the troops. Two bridges, six towers, three crowns to win, and every barbarian, archer and dragon on the board was paid for by someone in your chat.
 
 **[Play Bridge Brawl on Livecade](https://livecade.io/games/bridge-brawl/?utm_source=github&utm_medium=readme&utm_campaign=bridge-brawl)** - runs as a single browser source in OBS, Streamlabs, or TikTok LIVE Studio. Nothing for viewers to install.
 
@@ -18,7 +18,7 @@ Viewers take part with the actions TikTok already gives them: **gifts**, **likes
 | **Archer** | A pair of ranged attackers that can shoot air units down |
 | **Baby dragon** | Flies over the ground war and only ranged troops can stop it |
 | **Wizard** | Splash damage that clears a packed lane in one shot |
-| **Mini pekka** | Fast, fragile and hits hard, the tower breaker |
+| **Knight** | Fast, fragile and hits hard, the tower breaker |
 | **Valkyrie** | Tanky melee that holds a bridge against a crowd |
 | **Giant** | Slow, huge health pool, walks through fire toward the towers |
 
@@ -38,11 +38,11 @@ Two crown towers and a king per side. The king stays silent until one of its cro
 
 ## About the game
 
-Bridge Brawl is a Clash Royale style tower battle built for TikTok Live, with one difference that changes everything: nobody plays it with a deck. Your viewers are the deck. Red holds the top of the arena, blue holds the bottom, and every troop that walks a lane got there because someone in chat sent the gift bound to it. You are not playing against your audience, you are hosting the war between them.
+Bridge Brawl is a medieval tower battle built for TikTok Live, and your viewers decide everything that happens in it. Red holds the top of the arena, blue holds the bottom, and every troop that walks a lane got there because someone in chat sent the gift bound to it. You are not playing against your audience, you are hosting the war between them.
 
 ### Seven troops, each on its own gift
 
-Barbarians, archers, a baby dragon, a wizard, a mini pekka, a valkyrie and a giant, each bound to whichever gift you choose and each with real stats behind it. Ground troops walk their lane and fight whatever they meet; the baby dragon flies straight over the melee, so only archers, wizards and the towers themselves can bring it down. A viewer picking a dragon over a barbarian is making an actual tactical call, not just choosing a picture.
+Barbarians, archers, a baby dragon, a wizard, a knight, a valkyrie and a giant, each bound to whichever gift you choose and each with real stats behind it. Ground troops walk their lane and fight whatever they meet; the baby dragon flies straight over the melee, so only archers, wizards and the towers themselves can bring it down. A viewer picking a dragon over a barbarian is making an actual tactical call, not just choosing a picture.
 
 ### Crowns, kings and a clock
 
@@ -75,9 +75,9 @@ English, Spanish, Portuguese, French, German, Italian, Indonesian, Arabic, Turki
 ## FAQ
 
 <details>
-<summary><strong>Is Bridge Brawl like Clash Royale?</strong></summary>
+<summary><strong>How do viewers pick a side?</strong></summary>
 
-It is built in the same shape: two lanes, two bridges, crown towers, a king tower and a three crown win. The difference is who plays it. There is no deck and no elixir, because the troops come from your viewers sending gifts, so the whole audience is playing one side instead of one person playing a hand.
+Every gift belongs to one side, red or blue, and whoever sends it sends their troops to that side. You choose which gifts go with which side. Nobody has to sign up or type anything.
 
 </details>
 
