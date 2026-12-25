@@ -1,10 +1,10 @@
 # Bridge Brawl - Interactive TikTok Live Game
 
-> A medieval arena battle where your chat sends the troops.
+> Your viewers send the armies. Break the other castle's gate.
 
 ![Bridge Brawl](thumbnail.webp)
 
-A medieval arena battle where your viewers are the ones deploying the troops. Two bridges, six towers, three crowns to win, and every barbarian, archer and dragon on the board was paid for by someone in your chat.
+Two castles, one river, and your viewers send the armies. Angry villagers, pig knights, frying pan grannies and stone trolls pour over the bridges, hundreds at a time, until one side breaks the other's gate.
 
 **[Play Bridge Brawl on Livecade](https://livecade.io/games/bridge-brawl/?utm_source=github&utm_medium=readme&utm_campaign=bridge-brawl)** - runs as a single browser source in OBS, Streamlabs, or TikTok LIVE Studio. Nothing for viewers to install.
 
@@ -14,91 +14,102 @@ Viewers take part with the actions TikTok already gives them: **gifts**, **likes
 
 | Action | What it does |
 | --- | --- |
-| **Barbarian** | A squad of five melee fighters, the cheap way to flood a lane |
-| **Archer** | A pair of ranged attackers that can shoot air units down |
-| **Baby dragon** | Flies over the ground war and only ranged troops can stop it |
-| **Wizard** | Splash damage that clears a packed lane in one shot |
-| **Knight** | Fast, fragile and hits hard, the tower breaker |
-| **Valkyrie** | Tanky melee that holds a bridge against a crowd |
-| **Giant** | Slow, huge health pool, walks through fire toward the towers |
+| **Village Mob** | Five angry villagers with farm tools, the cheap way to fill a bridge |
+| **Squirrel Squad** | Two squirrels with crossbows that shoot from far and can hit the owl |
+| **Pan Granny** | Spins with her frying pan and hits everyone around her |
+| **Mad Alchemist** | Throws potions that burst over a whole group |
+| **Pig Knight** | Fast, hits hard and does double damage to towers |
+| **Bomber Owl** | Flies over the fight and drops exploding barrels |
+| **Stone Troll** | Bursts out of the ground, takes a huge beating and smashes towers |
 
 ## How it works
 
-### Every troop is a gift someone sent
+### Send troops with a gift
 
-Seven troops, each bound to whichever gift, like, follow or share you choose. Set how many a single trigger sends, so one gift can drop a lone giant or a wave of barbarians.
+Seven troops, each on the gift, like, follow or share you choose. Bigger gifts bring whole armies: 30 owls, or 50 stone trolls at once. You set how many each one sends.
 
-### Air beats ground, archers beat air
+### Break the towers and the gate
 
-The baby dragon flies over the whole ground army and only archers, wizards and towers can touch it. Ground troops fight what is in front of them. Counters actually matter, so chat learns what to send.
+A broken gate wins at once. If the clock runs out, the side that broke more towers wins, and if that is level, the side that did more damage to them.
 
-### Three crowns ends it
+### Storm the drawbridge
 
-Two crown towers and a king per side. The king stays silent until one of its crown towers falls, then wakes up for the last stand. Drop the king and the match ends immediately.
+For the last minute a third way opens in the middle, straight to both gates. A match that looked lost can still turn.
 
 ## About the game
 
-Bridge Brawl is a medieval tower battle built for TikTok Live, and your viewers decide everything that happens in it. Red holds the top of the arena, blue holds the bottom, and every troop that walks a lane got there because someone in chat sent the gift bound to it. You are not playing against your audience, you are hosting the war between them.
+Bridge Brawl is a 3D castle battle for TikTok Live where gifts send troops. Red holds the castle at the top, blue the one at the bottom, and a river runs between them. A viewer sends a gift, a squad comes out of that side's castle, crosses the bridge and joins the fight. Their name appears under their team, and their photo rides over the squad as it marches out.
 
-### Seven troops, each on its own gift
+### Seven troops, all of them a little mad
 
-Barbarians, archers, a baby dragon, a wizard, a knight, a valkyrie and a giant, each bound to whichever gift you choose and each with real stats behind it. Ground troops walk their lane and fight whatever they meet; the baby dragon flies straight over the melee, so only archers, wizards and the towers themselves can bring it down. A viewer picking a dragon over a barbarian is making an actual tactical call, not just choosing a picture.
+The Village Mob is five people with pitchforks and rakes. The Squirrel Squad shoots crossbows. Pan Granny spins and hits everyone around her, the Mad Alchemist throws potions that burst over a crowd, and the Pig Knight is fast and hits towers twice as hard. The Bomber Owl flies over the fight and drops barrels, and only other owls, squirrels, alchemists, trolls and the castles can hit it. The Stone Troll bursts out of the ground with a tree on his head.
 
-### Crowns, kings and a clock
+### Made for big crowds
 
-Each side defends two crown towers and a king. Take a crown tower and you bank a crown; take the king and the match ends on the spot. The king does not fire until one of its own crown towers has fallen, which turns the last stretch of every match into a real last stand. When the clock runs out the side with more crowns wins, and a tie falls to whoever did more tower damage, so a losing side that chipped away all match still has something to show for it.
+Each side can have 300 people on the field at once, or up to 500 if you raise the limit, and each one walks, swings and falls on their own. Out of the box a stack of a hundred Roses sends two hundred mobs, a thousand people who keep coming until the last one is out. When a side is full, new troops take the place of small ones at the back, so no gift is turned away.
 
-### It never sits empty
+### Break the gate
 
-An auto-fill trickle keeps a minimum number of troops on the board when the room is quiet, so a viewer arriving mid-match finds a battle already running rather than an empty field, and it backs off the moment real gifts start landing. Matches run as long as you set them and restart on their own, so the arena is always mid-fight when someone new walks in.
+Each castle has two towers and one gate. The Lord sleeps above his gate until his first tower falls, then he wakes up and throws his furniture at the enemy. Break the gate and the match is won on the spot. In the last minute a drawbridge drops in the middle and opens a straight road to both gates.
+
+### Five places to fight
+
+Mill Meadow, Frozen Lake, The Forge, Harbour and Lantern Night take turns, one for every match, or you pick the one you like. When the chat is quiet a few villagers keep fighting by themselves, and the next match starts on its own.
 
 ## What it looks like on stream
 
 <img src="stream.webp" alt="Bridge Brawl running on a TikTok Live" width="320">
 
-[Watch Bridge Brawl gameplay](https://cdn.livecade.io/games/bridge-brawl.mp4)
+[Watch Bridge Brawl gameplay](https://cdn.livecade.io/games/bridge-brawl-3d.mp4)
 
 ## What you can configure
 
-- **Interface language** - Twelve languages for the on-screen chrome
-- **Side names** - Rename Red and Blue to whatever rivalry you are running
-- **Match length** - One to sixty minutes per match, plus the pause before the next one
-- **Tower health and firepower** - Tune how long a tower survives and how hard it hits back
-- **Unit speed** - Speed the whole battle up or slow it down
-- **Maximum troops per side** - How crowded the arena is allowed to get
-- **Keep the battle going on its own** - A trickle of free troops when the room is quiet, off the moment real gifts land
+- **Map** - A new place every match, or one of the five all the time
+- **Team names and colors** - Any two teams you like. The color dresses the troops, roofs and flags
+- **Match length** - One to sixty minutes, and the pause before the next match
+- **Biggest army per side** - From 60 to 500 people
+- **Towers and troop speed** - How much the towers take, how hard they hit back and how fast troops cross the field
+- **Keep the battle going on its own** - A few villagers fight when nobody is sending gifts
+- **Interface language** - Thirteen languages for everything on screen
 
 ## Languages
 
-English, Spanish, Portuguese, French, German, Italian, Indonesian, Arabic, Turkish, Russian, Hindi, Romanian
+English, Spanish, Portuguese, French, German, Italian, Indonesian, Arabic, Turkish, Russian, Hindi, Romanian, Filipino
 
 ## FAQ
 
 <details>
 <summary><strong>How do viewers pick a side?</strong></summary>
 
-Every gift belongs to one side, red or blue, and whoever sends it sends their troops to that side. You choose which gifts go with which side. Nobody has to sign up or type anything.
-
-</details>
-
-<details>
-<summary><strong>How do viewers send troops?</strong></summary>
-
-Every troop is bound to a trigger you choose, usually a gift, and can also be a like streak, a follow or a share. Send the gift, the troop walks out of your side of the arena with the sender credited on screen. You set how many troops one trigger sends.
+Each gift you set up belongs to red or blue, and whoever sends it sends troops to that side. You choose which gifts go where. Nobody has to sign up or type anything.
 
 </details>
 
 <details>
 <summary><strong>How does a side win?</strong></summary>
 
-Take both crown towers and the king, or hold more crowns than the other side when the clock runs out. A tie on crowns falls to whichever side did more tower damage, so a side that spent the match chipping away is never empty handed.
+By breaking the other castle's gate, which ends the match at once. If the clock runs out first, the side that broke more towers wins. If that is level, the side that did more damage to them wins.
 
 </details>
 
 <details>
-<summary><strong>What happens when nobody is gifting?</strong></summary>
+<summary><strong>Can viewers see who sent what?</strong></summary>
 
-An auto-fill trickle keeps a minimum number of troops fighting so the arena is never an empty field, and it stops as soon as real gifts start arriving. Matches also restart on their own, so someone arriving mid stream always finds a battle in progress.
+Yes. The sender's name, photo and troop appear under their team, their photo rides over the squad as it walks out, and the three viewers who did the most damage are shown after every match.
+
+</details>
+
+<details>
+<summary><strong>What happens when nobody is sending gifts?</strong></summary>
+
+A few villagers on both sides keep fighting, so there is always something to watch. They stop coming when real gifts fill the field. The next match starts by itself.
+
+</details>
+
+<details>
+<summary><strong>Is it heavy for my computer?</strong></summary>
+
+It is a 3D game, so it needs hardware acceleration turned on in OBS or your streaming software. On an older computer, set a smaller army per side.
 
 </details>
 
